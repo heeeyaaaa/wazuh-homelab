@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repo has moved to [github.com/NameNotMine/wazuh-homelab](https://github.com/NameNotMine/wazuh-homelab).** I got locked out of this account (heeeyaaaa), so this copy is no longer updated. Blog: https://heeeyaaa.pages.dev
+
 # Wazuh Homelab
 
 Config files for setting up Wazuh monitoring on a personal Linux instance using Docker.
